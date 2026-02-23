@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para mi amor 💖</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hearts"></div>
+
+  <!-- FORMULARIO INICIAL -->
+  <div id="form-container">
+    <div class="form-container">
+      <h2>Bienvenida 💕</h2>
+      <input type="text" placeholder="Escribe tu nombre">
+      <input type="text" placeholder="¿Dónde nos vimos por primera vez?">
+      <input type="text" placeholder="Escribe tu color favorito">
+      <button onclick="mostrarGaleria()">Entrar</button>
+    </div>
+  </div>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <div class="content" id="content">
+    <h1 class="titulo">Para la mujer más hermosa del mundo 💘</h1>
+
+    <!-- CARTA -->
+    <div class="carta">
+      <img src="imagenes/carta.png" alt="Carta" class="sobre" onclick="mostrarTexto()">
+      <p id="texto-carta"></p>
+    </div>
+
+    <!-- GALERÍA -->
+    <div class="gallery" id="gallery">
+      <img src="imagenes/Imagen2.jpg" alt="Foto 2">
+      <img src="imagenes/Imagen3.jpg" alt="Foto 3">
+      <img src="imagenes/Imagen4.jpg" alt="Foto 4">
+      <img src="imagenes/Imagen5.jpg" alt="Foto 5">
+      <img src="imagenes/Imagen6.jpg" alt="Foto 6">
+      <img src="imagenes/Imagen7.jpg" alt="Foto 7">
+      <img src="imagenes/Imagen8.jpg" alt="Foto 8">
+
+      <video src="videos/video1.mp4" controls></video>
+      <video src="videos/video2.mp4" controls></video>
+      <video src="videos/video3.mp4" controls></video>
+    </div>
+
+    <!-- VIDEO DEDICATORIO -->
+<!-- SECCIÓN DE VIDEO DEDICATORIO -->
+<div class="dedicatoria">
+  <h2>Esta canción es dedicada para ti💕 </h2>
+  <div class="video-container">
+    <iframe 
+      width="560" 
+      height="315" 
+     src="https://www.youtube.com/embed/zLX_GcXt2pI?list=RDzLX_GcXt2pI"
+      title="Canción para ti 💞"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p class="mensaje-cancion">Cada letra de esta canción tiene un pedacito de lo que siento por ti 💖</p>
+</div>
+
+  <p class="mensaje-cancion">Cada nota de esta canción me recuerda a ti
+
+
+
+
+    <!-- FORMULARIO WHATSAPP -->
+    <div class="whatsapp-form">
+      <h2>💬 Dime algo bonito, quiero leer lo que sientes 💌</h2>
+      <textarea id="mensaje" placeholder="Escribe aquí tus palabras..."></textarea><br>
+      <button onclick="enviarWhatsApp()">Enviar por WhatsApp 💚</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
